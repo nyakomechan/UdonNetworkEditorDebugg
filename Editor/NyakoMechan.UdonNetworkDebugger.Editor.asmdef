@@ -1,0 +1,18 @@
+{
+    "name": "NyakoMechan.UdonNetworkDebugger.Editor",
+    "references": [
+        "VRC.ClientSim",
+        "VRC.Udon"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

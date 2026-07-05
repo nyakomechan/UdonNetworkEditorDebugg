@@ -1,0 +1,17 @@
+{
+  "name": "com.nyakomechan.udon-network-debugger",
+  "displayName": "Udon Network Debugger",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "VRChat ワールドの変数同期・ネットワークイベントを、ビルドせずに Unity エディター上 (ClientSim) だけでデバッグするエディター拡張。",
+  "author": {
+    "name": "nyakomechan",
+    "url": "https://github.com/nyakomechan"
+  },
+  "license": "MIT",
+  "vpmDependencies": {
+    "com.vrchat.worlds": ">=3.10.0"
+  },
+  "url": "https://github.com/nyakomechan/UdonNetworkEditorDebugg.git",
+  "repo": "https://github.com/nyakomechan/UdonNetworkEditorDebugg"
+}

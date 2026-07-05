@@ -16,7 +16,15 @@ VRChat ワールドの変数同期・ネットワークイベントを、ビル�
 
 ## 導入
 
-1. このリポジトリのフォルダを Unity プロジェクトの `Assets/Editor/UdonNetworkDebugger/` に配置します。
+VPM パッケージ (`com.nyakomechan.udon-network-debugger`) です。
+
+1. このリポジトリを Unity プロジェクトの `Packages/` 直下に clone します (埋め込みパッケージとして認識されます)。
+
+   ```
+   cd <YourProject>/Packages
+   git clone https://github.com/nyakomechan/UdonNetworkEditorDebugg.git com.nyakomechan.udon-network-debugger
+   ```
+
 2. VRChat SDK コントロールパネルの Settings で「Enable ClientSim」をオンにします。
 3. Play Mode に入り、`Tools > Udon Network Debugger` を開きます。
 
@@ -34,8 +42,9 @@ VRChat ワールドの変数同期・ネットワークイベントを、ビル�
 
 ## ファイル構成
 
-- `UdonNetworkDebuggerWindow.cs` — デバッグウィンドウ本体
-- `UdonNetworkDebugLog.cs` — Play Mode 中に SDK フックへ購読するロガー (ウィンドウを閉じていても記録)
+- `package.json` — VPM パッケージ定義
+- `Editor/UdonNetworkDebuggerWindow.cs` — デバッグウィンドウ本体
+- `Editor/UdonNetworkDebugLog.cs` — Play Mode 中に SDK フックへ購読するロガー (ウィンドウを閉じていても記録)
 
 ## License
 
